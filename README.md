@@ -1,7 +1,7 @@
 
 
 <a href="https://github.com/VoltAgent/voltagent">
-<img width="1500"  alt="claude-design" src="https://github.com/user-attachments/assets/c679bd35-ba7e-4d6f-834d-3f4b6e5a35e4" />
+<img width="1500" height="500" alt="Claude Design Collection by VoltAgent" src="./assets/claude-design.png" />
 </a>
 
 <br/>
